@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\pkr3.4it\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37D25083-737F-4763-8579-69C0A1B88BFE}|pkr3.4it.vcxproj|C:\\Users\\User\\source\\repos\\pkr3.4it\\Header.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{37D25083-737F-4763-8579-69C0A1B88BFE}|pkr3.4it.vcxproj|solutionrelative:Header.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D25083-737F-4763-8579-69C0A1B88BFE}|pkr3.4it.vcxproj|C:\\Users\\User\\source\\repos\\pkr3.4it\\pkr3.4it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{37D25083-737F-4763-8579-69C0A1B88BFE}|pkr3.4it.vcxproj|solutionrelative:pkr3.4it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Header.h",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\pkr3.4it\\Header.h",
+              "RelativeDocumentMoniker": "Header.h",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\pkr3.4it\\Header.h",
+              "RelativeToolTip": "Header.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-01T04:09:14.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "pkr3.4it.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\pkr3.4it\\pkr3.4it.cpp",
+              "RelativeDocumentMoniker": "pkr3.4it.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\pkr3.4it\\pkr3.4it.cpp",
+              "RelativeToolTip": "pkr3.4it.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-01T04:09:05.671Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
